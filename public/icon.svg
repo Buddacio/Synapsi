@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="synBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="synGlow" x1="160" y1="160" x2="352" y2="352" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#DBEAFE" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#synBg)" />
+  <path
+    d="M256 256 C210 212, 168 184, 134 150"
+    stroke="#FFFFFF"
+    stroke-width="24"
+    stroke-linecap="round"
+    opacity="0.92"
+  />
+  <path
+    d="M256 256 C306 206, 344 176, 378 148"
+    stroke="#FFFFFF"
+    stroke-width="24"
+    stroke-linecap="round"
+    opacity="0.92"
+  />
+  <path
+    d="M256 256 C206 306, 170 338, 136 368"
+    stroke="#FFFFFF"
+    stroke-width="24"
+    stroke-linecap="round"
+    opacity="0.92"
+  />
+  <path
+    d="M256 256 C308 302, 348 334, 380 364"
+    stroke="#FFFFFF"
+    stroke-width="24"
+    stroke-linecap="round"
+    opacity="0.92"
+  />
+  <circle cx="132" cy="148" r="34" fill="#93C5FD" stroke="#FFFFFF" stroke-width="12" />
+  <circle cx="380" cy="146" r="34" fill="#5EEAD4" stroke="#FFFFFF" stroke-width="12" />
+  <circle cx="134" cy="368" r="34" fill="#FDE047" stroke="#FFFFFF" stroke-width="12" />
+  <circle cx="382" cy="364" r="34" fill="#F9A8D4" stroke="#FFFFFF" stroke-width="12" />
+  <circle cx="256" cy="256" r="66" fill="url(#synGlow)" />
+  <circle cx="256" cy="256" r="30" fill="#1D4ED8" />
+</svg>

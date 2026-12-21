@@ -1,0 +1,6 @@
+{
+  "name": "Synapsi",
+  "description": "Studio personale local-first di Mind Mapping organico, Speed Map, Mappe Radiali, Capture Map e Lavagna Infinita con Auto-Forma e strumenti Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

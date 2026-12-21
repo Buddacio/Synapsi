@@ -1,0 +1,141 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* OpenDyslexic webfont for neuro-accessible reading mode */
+@font-face {
+  font-family: "OpenDyslexic";
+  src: url("https://cdn.jsdelivr.net/npm/open-dyslexic@1.0.3/woff/OpenDyslexic-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OpenDyslexic";
+  src: url("https://cdn.jsdelivr.net/npm/open-dyslexic@1.0.3/woff/OpenDyslexic-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-dm: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif-editorial: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --a11y-letter-spacing: 0em;
+  --a11y-line-height: 1.5;
+  --tint-canvas: #f8fafc;
+  --tint-surface: #ffffff;
+  --tint-subtle: #f1f5f9;
+}
+
+/* Soothing background tint presets */
+html[data-tint="pastel"] {
+  --tint-canvas: #edf4f2;
+  --tint-surface: #f7fbfa;
+  --tint-subtle: #e2eeea;
+}
+
+html[data-tint="cream"] {
+  --tint-canvas: #f9f5ea;
+  --tint-surface: #fffdf7;
+  --tint-subtle: #f1ead9;
+}
+
+html[data-tint="sepia"] {
+  --tint-canvas: #f1e6d2;
+  --tint-surface: #faf3e5;
+  --tint-subtle: #e7d9be;
+}
+
+html.dark,
+html[data-tint="dark"] {
+  --tint-canvas: #020617;
+  --tint-surface: #0f172a;
+  --tint-subtle: #1e293b;
+}
+
+/* High-legibility font overrides when activated via Neuro-Settings */
+html[data-a11y-font="atkinson"] {
+  --font-sans: "Atkinson Hyperlegible", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Atkinson Hyperlegible", ui-sans-serif, system-ui, sans-serif;
+}
+
+html[data-a11y-font="opendyslexic"] {
+  --font-sans: "OpenDyslexic", "Atkinson Hyperlegible", ui-sans-serif, sans-serif;
+  --font-display: "OpenDyslexic", "Atkinson Hyperlegible", ui-sans-serif, sans-serif;
+}
+
+html[data-a11y-font="atkinson"] body,
+html[data-a11y-font="atkinson"] input,
+html[data-a11y-font="atkinson"] textarea,
+html[data-a11y-font="atkinson"] button,
+html[data-a11y-font="atkinson"] select {
+  font-family: "Atkinson Hyperlegible", ui-sans-serif, system-ui, sans-serif;
+}
+
+html[data-a11y-font="opendyslexic"] body,
+html[data-a11y-font="opendyslexic"] input,
+html[data-a11y-font="opendyslexic"] textarea,
+html[data-a11y-font="opendyslexic"] button,
+html[data-a11y-font="opendyslexic"] select {
+  font-family: "OpenDyslexic", "Atkinson Hyperlegible", ui-sans-serif, sans-serif;
+}
+
+/* Soothing tint application on light mode canvases & panels */
+html[data-tint="pastel"]:not(.dark) .synapsi-canvas-bg,
+html[data-tint="cream"]:not(.dark) .synapsi-canvas-bg,
+html[data-tint="sepia"]:not(.dark) .synapsi-canvas-bg {
+  background-color: var(--tint-canvas);
+}
+
+html[data-tint="pastel"]:not(.dark) .synapsi-surface,
+html[data-tint="cream"]:not(.dark) .synapsi-surface,
+html[data-tint="sepia"]:not(.dark) .synapsi-surface {
+  background-color: var(--tint-surface);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    letter-spacing: var(--a11y-letter-spacing);
+    line-height: var(--a11y-line-height);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle custom scrollbars for panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(71, 85, 105, 0.55);
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.75);
+}
