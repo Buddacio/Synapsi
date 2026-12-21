@@ -1,33 +1,32 @@
-# 🧠 Synapsi — Mind Mapping & Visual Thinking Locale
+#  Synapsi — Local-First Mind Mapping & Visual Thinking
 
-**Synapsi** è un'applicazione web *local-first* di mind mapping e pensiero visivo su lavagna infinita, progettata per ridurre l'attrito cognitivo e supportare il modo in cui lavorano le menti neurodivergenti (ADHD, dislessia, pensatori visivi e non lineari).
+**Synapsi** is a *local-first*, infinite-canvas mind mapping and visual thinking web application designed to reduce cognitive friction and support how neurodivergent minds work (ADHD, dyslexia, visual and non-linear thinkers).
 
-🔗 **Prova l'app live:** [synapsi.ai.studio](https://synapsi.ai.studio/)
+🔗 **Try the live app:** [synapsi.ai.studio](https://synapsi.ai.studio/)
 
 ---
 
-## 🎯 Perché Synapsi?
+##  Why Synapsi?
 
-Molti strumenti di produttività impongono gerarchie rigide, menu complessi e sincronizzazioni cloud che creano distrazione e sovraccarico. Synapsi nasce con l'obiettivo opposto: offrire uno spazio pulito, veloce e privato in cui trasformare flussi di pensiero ramificati in strutture visive chiare.
+Most productivity tools enforce rigid hierarchies, cluttered menus, and cloud-dependent workflows that create distraction and cognitive overload. Synapsi is built with the opposite goal: providing a clean, fast, and private space to turn branching trains of thought into clear visual structures.
 
-* **Zero attrito nella cattura:** passi dall'idea alla mappa in pochi secondi, senza perdere il filo.
-* **Pensiero non lineare:** collega concetti liberamente invece di forzarli in elenchi puntati o blocchi di testo.
-* **Local-first e privato:** i tuoi dati restano sul tuo dispositivo, senza account obbligatori né distrazioni esterne.
+* **Zero-friction capture:** Go from idea to map in seconds without losing your train of thought.
+* **Non-linear thinking:** Connect concepts freely instead of forcing them into bullet lists or walls of text.
+* **Local-first & private:** Your data stays on your device—no mandatory accounts, no external distractions.
 
-## ✨ Funzionalità principali
+##  Key Features
 
-* **Lavagna infinita (Infinite Canvas):** spazio di lavoro illimitato per espandere mappe e progetti complessi senza vincoli di pagina.
-* **Modalità di mappatura flessibili:** supporto per mappe organiche, *speed map* per il brainstorming rapido e mappe radiali.
-* **Scrittura a mano e input naturale:** pensato per integrarsi con tavoletta grafica e scrittura a mano libera, con riconoscimento del testo.
-* **Ancore visive con AI:** generazione di immagini tramite intelligenza artificiale per associare concetti astratti a riferimenti visivi immediati.
-* **Design ad alta leggibilità:** interfaccia pulita e contrasti studiati per favorire il focus e ridurre l'affaticamento visivo.
+* **Infinite Canvas:** An unlimited workspace to expand complex maps and projects without page boundaries.
+* **Flexible Mapping Modes:** Supports organic maps, *speed maps* for rapid brainstorming, and radial maps.
+* **Handwriting & Natural Input:** Built to work seamlessly with graphics tablets and freehand writing, complete with handwriting recognition.
+* **High-Readability Design:** Clean interface and carefully chosen contrast to support focus and reduce visual fatigue.
 
-## 🚀 Avvio rapido
+##  Quick Start
 
-Puoi usare Synapsi direttamente dal browser su [synapsi.ai.studio](https://synapsi.ai.studio/) oppure clonare la repository per eseguirlo in locale:
+Use Synapsi directly in your browser at [synapsi.ai.studio](https://synapsi.ai.studio/), or clone the repository to run it locally:
 
 ```bash
-git clone [https://github.com/TUO-USERNAME/synapsi.git](https://github.com/TUO-USERNAME/synapsi.git)
+git clone [https://github.com/YOUR-USERNAME/synapsi.git](https://github.com/YOUR-USERNAME/synapsi.git)
 cd synapsi
 npm install
 npm run dev
